@@ -1,0 +1,7 @@
+case,orig_path,condition,label,C2_correct,D2_correct,C2_prediction,D2_prediction,stays_correct,leaf_id,both_wrong,label_used
+Correct 1,PlantVillage-Dataset/raw/color/Tomato___healthy/00bce074-967b-4d50-967a-31fdaa35e688___RS_HL 0223.JPG,clean,healthy,True,True,healthy,healthy,4.0,,,
+Correct 2,PlantVillage-Dataset/raw/color/Tomato___Early_blight/676eb874-87e8-4f5d-bd38-013799c31996___RS_Erly.B 6458.JPG,clean,early_blight,True,True,early_blight,early_blight,5.0,,,
+Correct 3,PlantVillage-Dataset/raw/color/Tomato___Late_blight/0334d40b-d880-442f-a7db-e5c85a2e0bed___RS_Late.B 6367.JPG,clean,late_blight,True,True,late_blight,late_blight,5.0,,,
+Wrong 1,PlantVillage-Dataset/raw/color/Tomato___Early_blight/496e8f67-eec4-47be-9c37-b7e8fd4cf230___RS_Erly.B 7743.JPG,clean,early_blight,True,False,early_blight,late_blight,,early_blight_126,False,False
+Wrong 2,PlantVillage-Dataset/raw/color/Tomato___healthy/b66ce067-f338-4ae5-8f62-578ce164456a___RS_HL 0610.JPG,dark_g2.0,healthy,False,True,late_blight,healthy,,healthy_151,False,False
+Wrong 3,PlantVillage-Dataset/raw/color/Tomato___Early_blight/3e9af11d-b43d-4bfd-9cdf-1b0d847d3bf6___RS_Erly.B 7739.JPG,noise_3,early_blight,True,False,early_blight,late_blight,,early_blight_125,False,True

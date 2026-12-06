@@ -1,0 +1,167 @@
+{
+  "runs": [
+    "C0",
+    "D0",
+    "D1",
+    "D2",
+    "C2"
+  ],
+  "conditions": [
+    "clean",
+    "dark_g1.5",
+    "dark_g2.0",
+    "noise_1",
+    "noise_3"
+  ],
+  "labels": [
+    "healthy",
+    "early_blight",
+    "late_blight"
+  ],
+  "test_photos_per_condition": 436,
+  "macro_f1": {
+    "C0": {
+      "clean": 0.955899,
+      "dark_g1.5": 0.647414,
+      "dark_g2.0": 0.211884,
+      "noise_1": 0.948775,
+      "noise_3": 0.865984
+    },
+    "D0": {
+      "clean": 0.976851,
+      "dark_g1.5": 0.98149,
+      "dark_g2.0": 0.948755,
+      "noise_1": 0.956078,
+      "noise_3": 0.859486
+    },
+    "D1": {
+      "clean": 0.988419,
+      "dark_g1.5": 0.9745,
+      "dark_g2.0": 0.958176,
+      "noise_1": 0.967537,
+      "noise_3": 0.946541
+    },
+    "D2": {
+      "clean": 0.988425,
+      "dark_g1.5": 0.9815,
+      "dark_g2.0": 0.962837,
+      "noise_1": 0.98611,
+      "noise_3": 0.986133
+    },
+    "C2": {
+      "clean": 0.95817,
+      "dark_g1.5": 0.543768,
+      "dark_g2.0": 0.180714,
+      "noise_1": 0.955783,
+      "noise_3": 0.955783
+    }
+  },
+  "accuracy": {
+    "C0": {
+      "clean": 0.956422,
+      "dark_g1.5": 0.642202,
+      "dark_g2.0": 0.341743,
+      "noise_1": 0.949541,
+      "noise_3": 0.862385
+    },
+    "D0": {
+      "clean": 0.977064,
+      "dark_g1.5": 0.981651,
+      "dark_g2.0": 0.949541,
+      "noise_1": 0.956422,
+      "noise_3": 0.860092
+    },
+    "D1": {
+      "clean": 0.988532,
+      "dark_g1.5": 0.974771,
+      "dark_g2.0": 0.958716,
+      "noise_1": 0.96789,
+      "noise_3": 0.947248
+    },
+    "D2": {
+      "clean": 0.988532,
+      "dark_g1.5": 0.981651,
+      "dark_g2.0": 0.963303,
+      "noise_1": 0.986239,
+      "noise_3": 0.986239
+    },
+    "C2": {
+      "clean": 0.958716,
+      "dark_g1.5": 0.561927,
+      "dark_g2.0": 0.330275,
+      "noise_1": 0.956422,
+      "noise_3": 0.956422
+    }
+  },
+  "ms_per_photo": {
+    "C0": 5.592,
+    "D0": 1.05,
+    "D1": 1.812,
+    "D2": 1.819,
+    "C2": 6.426
+  },
+  "case_studies": [
+    {
+      "case": "Correct 1",
+      "condition": "clean",
+      "label": "healthy",
+      "C2_prediction": "healthy",
+      "D2_prediction": "healthy",
+      "orig_path": "PlantVillage-Dataset/raw/color/Tomato___healthy/00bce074-967b-4d50-967a-31fdaa35e688___RS_HL 0223.JPG"
+    },
+    {
+      "case": "Correct 2",
+      "condition": "clean",
+      "label": "early_blight",
+      "C2_prediction": "early_blight",
+      "D2_prediction": "early_blight",
+      "orig_path": "PlantVillage-Dataset/raw/color/Tomato___Early_blight/676eb874-87e8-4f5d-bd38-013799c31996___RS_Erly.B 6458.JPG"
+    },
+    {
+      "case": "Correct 3",
+      "condition": "clean",
+      "label": "late_blight",
+      "C2_prediction": "late_blight",
+      "D2_prediction": "late_blight",
+      "orig_path": "PlantVillage-Dataset/raw/color/Tomato___Late_blight/0334d40b-d880-442f-a7db-e5c85a2e0bed___RS_Late.B 6367.JPG"
+    },
+    {
+      "case": "Wrong 1",
+      "condition": "clean",
+      "label": "early_blight",
+      "C2_prediction": "early_blight",
+      "D2_prediction": "late_blight",
+      "orig_path": "PlantVillage-Dataset/raw/color/Tomato___Early_blight/496e8f67-eec4-47be-9c37-b7e8fd4cf230___RS_Erly.B 7743.JPG"
+    },
+    {
+      "case": "Wrong 2",
+      "condition": "dark_g2.0",
+      "label": "healthy",
+      "C2_prediction": "late_blight",
+      "D2_prediction": "healthy",
+      "orig_path": "PlantVillage-Dataset/raw/color/Tomato___healthy/b66ce067-f338-4ae5-8f62-578ce164456a___RS_HL 0610.JPG"
+    },
+    {
+      "case": "Wrong 3",
+      "condition": "noise_3",
+      "label": "early_blight",
+      "C2_prediction": "early_blight",
+      "D2_prediction": "late_blight",
+      "orig_path": "PlantVillage-Dataset/raw/color/Tomato___Early_blight/3e9af11d-b43d-4bfd-9cdf-1b0d847d3bf6___RS_Erly.B 7739.JPG"
+    }
+  ],
+  "source_hashes": {
+    "manifest_sha256": "45002d3f003aa7aea366a929056c5ef60375408cd0ca74232ac96af6a03d80ec",
+    "processing_settings_sha256": "b0c832b3e80c231a6096e086289a2382bf155e1ec224e30aa4476ad3400f4b92"
+  },
+  "device": "cuda:0 (NVIDIA GeForce RTX 4060)",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "opencv-python": "5.0.0.93",
+    "scikit-learn": "1.9.1",
+    "scikit-image": "0.26.0",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124"
+  }
+}

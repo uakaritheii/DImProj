@@ -1,0 +1,6 @@
+run,model,processing,val_accuracy,val_macro_f1,training_seconds,checkpoint,best_phase,best_epoch
+C0,HSV_LBP_RBF_SVM,none,0.9886363636363636,0.9883750987950627,21.45536364999998,outputs/models/C0.joblib,,
+D0,ResNet18,none,0.9818181818181818,0.9814376178276212,56.5319031250001,outputs/models/D0_best.pt,finetune,15.0
+D1,ResNet18,CLAHE,0.9840909090909091,0.9838966755884845,56.56561399799989,outputs/models/D1_best.pt,finetune,15.0
+D2,ResNet18,CLAHE_then_median,0.9886363636363636,0.9885038252161205,60.793447013000105,outputs/models/D2_best.pt,finetune,19.0
+C2,HSV_LBP_RBF_SVM,CLAHE_then_median,0.9840909090909091,0.9837092009309666,22.379563647000168,outputs/models/C2.joblib,,

@@ -1,0 +1,6 @@
+condition,D2 mistakes,fixed without median,only D1 right,only D2 right
+clean,5,1,3,3
+dark_g1.5,8,1,6,9
+dark_g2.0,16,4,9,11
+noise_1,6,2,5,13
+noise_3,6,1,6,23
